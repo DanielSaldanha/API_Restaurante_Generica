@@ -1,0 +1,6 @@
+@TreinoComApiGenerica_HostAddress = http://localhost:5241
+
+GET {{TreinoComApiGenerica_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
