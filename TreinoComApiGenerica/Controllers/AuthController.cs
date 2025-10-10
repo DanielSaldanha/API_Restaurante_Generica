@@ -16,7 +16,7 @@ namespace TreinoComApiGenerica.Controllers
         [HttpPost("login")]
         public async Task<ActionResult> login([FromBody] Credenciais user)
         {
-            var verificador = await _context.Cadastro.FirstOrDefaultAsync(u => u.nome == user.nome);
+            var verificador = await _context.Cadastro.FirstOrDefaultAsync(u => u.nome == user.nome);//busca um objeto sob um condição especifica
             if (user == null || string.IsNullOrEmpty(verificador.senhas) ||
                 !BCrypt.Net.BCrypt.Verify(user.senha, verificador.senhas))
             {

@@ -37,7 +37,7 @@ namespace TreinoComApiGenerica.Controllers
                 // Supondo que prato tenha uma propriedade chamada Nome ou similar
                 if (task.tarefa.Trim().Equals(tarefa.tarefa.Trim(), StringComparison.OrdinalIgnoreCase))
                 {
-                    return BadRequest("Prato já registrado");
+                    return BadRequest("Tarefa já registrada");
                 }
             }
 
